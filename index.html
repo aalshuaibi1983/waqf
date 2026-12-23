@@ -4,7 +4,7 @@
 <title>بوابة الوقف</title>
 <meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#1f3f4e"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="الوقف"><meta name="format-detection" content="telephone=no">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; form-action 'none'; base-uri 'none'">
-<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-192.png">
+<script>if(!(/iPhone|iPad|iPod/.test(navigator.userAgent)||(/Mac/.test(navigator.userAgent)&&navigator.maxTouchPoints>1))){const l=document.createElement('link');l.rel='manifest';l.href='manifest.webmanifest';document.head.append(l)}</script><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-192.png">
 <style>@font-face{font-family:'IBM Plex Sans Arabic';font-weight:400;font-display:swap;src:url(ibm-plex-sans-arabic-arabic-400.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+200C-200E,U+FB50-FDFF,U+FE70-FEFC}
 @font-face{font-family:'IBM Plex Sans Arabic';font-weight:400;font-display:swap;src:url(ibm-plex-sans-arabic-latin-400.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F,U+2212}
 @font-face{font-family:'IBM Plex Sans Arabic';font-weight:600;font-display:swap;src:url(ibm-plex-sans-arabic-arabic-600.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+200C-200E,U+FB50-FDFF,U+FE70-FEFC}
@@ -35,6 +35,7 @@ label{display:block;font-weight:600;font-size:15px}label>input,label>select,labe
 
 <style>
 header{background:var(--pom);color:#fff;padding-top:env(safe-area-inset-top,0px)}
+body{font-size:19px}label,.soft{font-size:17px}label>input,label>select,label>textarea{font-size:19px}nav button{font-size:17px!important}.li small{font-size:16px!important}.hero .row button{min-height:76px!important;font-size:21px!important}.pk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:6px}.pk.u{grid-template-columns:repeat(5,minmax(0,1fr))}.pk button{min-height:54px;padding:4px 6px;line-height:1.3}.pk button[aria-pressed=true]{background:#1f3f4e;border-color:#1f3f4e;color:#fff}.pk.u button{font-size:21px}#t-save{min-height:62px;font-size:21px}#t-more summary{min-height:44px;cursor:pointer;font-weight:600;padding:8px 0}#t-more>*{margin-bottom:12px}#wel ol{font-size:21px}#wel li{padding:9px 0!important}#wel h2{font-size:27px}#wel #skip{background:none;border:0;font-weight:400;font-size:17px;color:var(--soft);min-height:46px}#setl{margin-top:26px;width:100%}
 #wel{padding-block:26px 40px}#wel h2{margin-bottom:8px}#wel ol{padding-inline-start:24px;margin:10px 0}#wel li{padding:5px 0}#wel section{background:var(--panel);border-radius:14px;padding:18px;margin-bottom:16px}#wel button{margin-top:12px;width:100%;min-height:56px}#wel svg{width:24px;height:24px;vertical-align:-6px;margin:0 3px}
 .top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:14px}.top h1{font-size:21px;flex:1}#yr{width:auto;min-height:44px;background:transparent;color:#fff;border-color:#ffffff70;font-weight:600;padding:4px 10px}#yr option{background:#fff;color:#1b2429}
 nav{display:flex;gap:4px}nav button{background:none;border:0;color:inherit;padding:6px 12px}nav button[aria-current=true]{background:#fff;color:#1f3f4e}
@@ -42,7 +43,7 @@ nav{display:flex;gap:4px}nav button{background:none;border:0;color:inherit;paddi
 #msg{background:var(--panel);padding:12px 0;border-bottom:1px solid var(--line)}
 </style>
 <header><div class="wrap top"><h1 id="wname">بوابة الوقف</h1><select id="yr" aria-label="السنة المالية"></select>
-<nav id="nav" aria-label="الأقسام"><button data-v="home" aria-current="true">الرئيسية</button><button data-v="tx">الحركات</button><button data-v="units">الشقق</button><button data-v="rep">التقارير</button><button data-v="set">الإعدادات</button></nav></div></header>
+<nav id="nav" aria-label="الأقسام"><button data-v="home" aria-current="true">الرئيسية</button><button data-v="tx">الحركات</button><button data-v="units">الشقق</button><button data-v="rep">التقارير</button></nav></div></header>
 <div id="msg"><div class="wrap row"><span id="msgt" role="status" style="flex:1 1 220px">جارٍ فتح السجل…</span><button class="go" id="keep">حفظ نسخة</button></div></div>
 
 <style>
@@ -66,11 +67,9 @@ nav{display:flex;gap:4px}nav button{background:none;border:0;color:inherit;paddi
 </style>
 <main>
 <div id="wel" class="wrap" hidden>
- <section id="ins"><h2>ثبّت التطبيق على جوالك</h2><div id="ins-ios" hidden><p>على الآيفون، افتح هذه الصفحة في Safari، ثم:</p><ol><li>اضغط زر المشاركة <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 15V3M8 7l4-4 4 4M7 11H5v10h14V11h-2"/></svg></li><li>اختر «إضافة إلى الشاشة الرئيسية»</li><li>اضغط «إضافة»، ثم افتح التطبيق من أيقونته</li></ol></div>
- <div id="ins-and" hidden><p>على الأندرويد، افتح هذه الصفحة في Chrome.</p><button class="go" id="insb" hidden>تثبيت التطبيق</button><p id="insm" style="margin-top:8px">إن لم يظهر زر التثبيت، فاضغط قائمة المتصفح (النقاط الثلاث)، ثم «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية».</p></div>
- <p class="soft">ثبّت التطبيق أولًا، ثم أدخل البيانات من داخله.</p></section>
- <section><h2>أدخل سجل الوقف</h2><p>انسخ رسالة السجل التي وصلتك في الواتساب، ثم ألصقها هنا.</p><label for="pst" style="margin-top:12px">رسالة السجل</label><textarea id="pst" rows="3" autocomplete="off" spellcheck="false" placeholder="اضغط هنا مطولًا، ثم «لصق»"></textarea><p class="err" id="perr" role="alert"></p><button class="go" id="pgo">إدخال السجل</button><button id="imp">لدي ملف بدل الرسالة</button><button id="fresh">البدء بسجل جديد فارغ</button></section>
- <p class="soft">تبقى البيانات على هذا الجهاز فقط، ولا تُرسل إلى أي موقع.</p></div>
+ <section id="ins"><h2 id="insh">ثبّت التطبيق</h2><div id="ins-ios" hidden><ol><li>اضغط زر المشاركة <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 15V3M8 7l4-4 4 4M7 11H5v10h14V11h-2"/></svg></li><li>اختر «إضافة إلى الشاشة الرئيسية»</li><li>اضغط «إضافة»</li></ol><p>ثم افتح «الوقف» من شاشة جوالك، وستجد سجلك جاهزًا.</p><p class="soft" style="margin-top:8px">إن لم تجد زر المشاركة فاضغط النقاط الثلاث أسفل الشاشة.</p></div>
+ <div id="ins-and" hidden><button class="go" id="insb" hidden>تثبيت التطبيق</button><p id="insm">اضغط النقاط الثلاث أعلى المتصفح، ثم «إضافة إلى الشاشة الرئيسية».</p></div><button id="skip" hidden>المتابعة بدون تثبيت</button></section>
+ <section id="imps"><h2>أدخل سجل الوقف</h2><p>افتح الرابط الذي وصلك في الواتساب، أو ألصقه هنا.</p><label for="pst" style="margin-top:12px">الرابط</label><textarea id="pst" rows="3" autocomplete="off" spellcheck="false" placeholder="اضغط هنا مطولًا، ثم «لصق»"></textarea><p class="err" id="perr" role="alert"></p><button class="go" id="pgo">إدخال السجل</button><button id="imp">لدي نسخة احتياطية</button><button id="fresh">سجل جديد فارغ</button></section></div>
 <section id="v-home">
  <div id="newy" hidden><div class="wrap row"><span id="newyt"></span><button class="go" id="newyb">إضافة السنة</button></div></div>
  <div class="hero"><div class="wrap"><div><h2 id="ledt">بيان الوقف</h2><dl class="led"><div id="opr"><dt>رصيد مرحّل من السنوات السابقة</dt><dd class="num" id="hop"></dd></div><div><dt>الإيرادات</dt><dd class="num in" id="hin"></dd></div><div><dt>المصروفات</dt><dd class="num out" id="hout"></dd></div><div class="t"><dt>الرصيد المتبقي (ريال)</dt><dd class="num" id="bal">—</dd></div></dl>
@@ -94,7 +93,7 @@ nav{display:flex;gap:4px}nav button{background:none;border:0;color:inherit;paddi
  <div class="row"><button class="go dl" id="pdf">تقرير PDF</button><button class="dl" id="xls">ملف Excel</button><button id="copy">نسخ ملخص للواتساب</button></div>
  <div class="tot" id="tot"></div><div id="rnote"></div>
  <div class="cols" style="padding-top:10px"><div><h2>المصروفات حسب التصنيف</h2><div id="rc"></div></div><div><h2>الإيرادات حسب الشقة</h2><div id="ru"></div></div></div>
- <div id="mon"></div><div id="ys"></div></div></section>
+ <div id="mon"></div><div id="ys"></div><button data-go="set" id="setl">الإعدادات والنسخة الاحتياطية</button></div></section>
 
 <style>.sf{display:grid;gap:14px;max-width:560px;margin:14px 0 34px}</style>
 <section id="v-set" hidden><div class="wrap sec"><h2>الإعدادات</h2><form class="sf" id="sf"><label>اسم الوقف<input id="s-name" required></label><label>بداية السجل<input id="s-since" type="date"></label><label>رصيد افتتاحي قبل بداية السجل (ريال)<input id="s-open" inputmode="decimal"></label><label>نسبة أتعاب مكتب التحصيل من الإيجارات (%)<input id="s-fee" inputmode="decimal"></label><button class="go edit">حفظ الإعدادات</button></form>
@@ -112,10 +111,10 @@ dialog form{display:grid;gap:14px;padding:18px}.two{display:grid;grid-template-c
 </style>
 <dialog id="td" aria-labelledby="t-h"><form id="tf" method="dialog" novalidate><h2 id="t-h"></h2>
  <label>المبلغ (ريال)<input id="t-amt" inputmode="decimal" autocomplete="off"></label>
- <label id="t-catl">التصنيف<select id="t-cat"></select></label><label id="t-newl" hidden>اسم التصنيف الجديد<input id="t-new"></label>
- <div id="t-rent"><label>الشقة<select id="t-unit"></select></label><div style="margin-top:14px"><b style="font-size:15px">المدة المدفوعة</b><div class="ch" id="t-mo"></div></div></div>
- <div class="two"><label>التاريخ<input id="t-date" type="date"></label><label id="t-untill">مدفوع حتى<input id="t-until" type="date"></label></div>
- <label>ملاحظة<input id="t-note" autocomplete="off"></label><p class="soft" id="t-src"></p><p class="err" id="t-err" role="alert"></p>
+ <div id="t-pk"></div><label id="t-catl" hidden>التصنيف<select id="t-cat"></select></label><label id="t-newl" hidden>اكتب النوع الجديد<input id="t-new"></label>
+ <div id="t-rent"><b>الشقة</b><div class="pk u" id="t-up"></div><label hidden><select id="t-unit" tabindex="-1"></select></label><div style="margin-top:14px"><b>المدة المدفوعة</b><div class="ch" id="t-mo"></div></div></div>
+<details id="t-more"><summary id="t-ms">التاريخ والملاحظة</summary> <div class="two"><label>التاريخ<input id="t-date" type="date"></label><label id="t-untill">مدفوع حتى<input id="t-until" type="date"></label></div>
+ <label>ملاحظة<input id="t-note" autocomplete="off"></label></details><p class="soft" id="t-src"></p><p class="err" id="t-err" role="alert"></p>
  <div class="row"><button class="go" style="flex:2" id="t-save">حفظ</button><button type="button" style="flex:1" data-close>إغلاق</button></div>
  <div class="row" id="t-ex"><button type="button" id="t-rec" class="dl">سند قبض</button><button type="button" id="t-del" class="out">حذف الحركة</button></div></form></dialog>
 <dialog id="ud" aria-labelledby="u-h"><form id="uf" method="dialog" novalidate><h2 id="u-h"></h2><div class="two"><label>الاسم<input id="u-name"></label><label>وصف إضافي<input id="u-extra"></label></div><label>اسم المستأجر<input id="u-ten" autocomplete="off"></label><label>جوال المستأجر<input id="u-ph" inputmode="tel" autocomplete="off" placeholder="05xxxxxxxx"></label><label>مدفوع حتى<input id="u-to" type="date"></label><p class="soft" id="u-hint"></p><p class="err" id="u-err" role="alert"></p><div class="row"><button class="go edit" style="flex:2">حفظ</button><button type="button" style="flex:1" data-close>إغلاق</button></div></form></dialog>
@@ -195,16 +194,20 @@ function form(k,t,pre={}){cur={k,id:t?.id||null,o:t||null};autoU=!t;mo=t?t.month
  $('t-unit').innerHTML='<option value="">اختر الشقة</option>'+U().map(u=>`<option value="${h(u.no)}">${h(u.name+(u.tenant?'، '+u.tenant:''))}</option>`).join('');$('t-unit').value=t?.unit??pre.unit??'';
  $('t-amt').value=t?t.amt:'';$('t-date').value=t?t.date||'':!Y||Y===+today().slice(0,4)?today():'';$('t-until').value=t?.until||'';$('t-note').value=t?.note||'';$('t-new').value='';
  $('t-src').textContent=t?.src?'كما ورد في ملف الوورد: '+t.src:'';$('t-ex').hidden=!t;$('t-rec').hidden=k!=='in'||(!standalone&&!dl);$('t-del').hidden=$('t-save').hidden=!canW;
- if(pre.unit)last();sync();$('td').showModal();if(!t)$('t-amt').focus()}
+ $('t-more').open=!!t||!$('t-date').value;if(pre.unit)last();sync();$('td').showModal();$('td').scrollTop=0;if(!t)$('t-amt').focus()}
 function last(){if(cur.id)return;const a=T().find(t=>t.unit===+$('t-unit').value&&t.months);if(a){if(!$('t-amt').value)$('t-amt').value=a.amt;mo=a.months}}
-function sync(){const r=cur.k==='in'&&$('t-cat').value==='إيجار';$('t-rent').hidden=$('t-untill').hidden=!r;$('t-newl').hidden=$('t-cat').value!=='+';
+function picks(){const c=$('t-cat').value,o=[...$('t-cat').options].filter(x=>x.value);$('t-pk').innerHTML=`<b>${cur.k==='in'?'نوع الإيراد':'نوع المصروف'}</b><div class="pk">${o.map(x=>`<button type="button" data-c="${h(x.value)}" aria-pressed="${x.value===c}">${h(x.value==='+'?'نوع آخر':x.textContent)}</button>`).join('')}</div>`;
+ $('t-up').innerHTML=U().map(u=>`<button type="button" data-n="${h(u.no)}" aria-label="${h(u.name)}" aria-pressed="${$('t-unit').value===String(u.no)}">${h(u.no)}</button>`).join('');$('t-ms').textContent='التاريخ: '+($('t-date').value?dl_($('t-date').value):'غير محدد')+'، وملاحظة'}
+$('t-pk').onclick=e=>{const b=e.target.closest('[data-c]');if(b){$('t-cat').value=b.dataset.c;sync();if(b.dataset.c==='+')$('t-new').focus()}};
+$('t-up').onclick=e=>{const b=e.target.closest('[data-n]');if(b){$('t-unit').value=b.dataset.n;$('t-amt').value='';last();sync()}};
+function sync(){picks();const r=cur.k==='in'&&$('t-cat').value==='إيجار';$('t-rent').hidden=$('t-untill').hidden=!r;$('t-newl').hidden=$('t-cat').value!=='+';
  $('t-mo').innerHTML=[[1,'شهر'],[3,'3 أشهر'],[6,'6 أشهر'],[12,'سنة'],[0,'دفعة جزئية']].map(([m,x])=>`<button type="button" data-m="${m}" aria-pressed="${(mo||0)===m}">${x}</button>`).join('');
  if(r&&autoU){const n=+$('t-unit').value,b=n&&(paid(n,cur.id)||$('t-date').value);$('t-until').value=mo&&isD(b)?addM(b,mo):''}}
 $('t-mo').onclick=e=>{const b=e.target.closest('button');if(b){mo=+b.dataset.m||null;sync();$('t-mo').querySelector(`[data-m="${mo||0}"]`).focus()}};
 $('t-cat').onchange=$('t-date').onchange=sync;$('t-unit').onchange=()=>{last();sync()};$('t-until').oninput=()=>autoU=false;
 let busy=false;
 $('tf').onsubmit=async e=>{e.preventDefault();if(busy||!canW)return;const a=num($('t-amt').value),r=!$('t-rent').hidden;let c=$('t-cat').value;if(c==='+')c=$('t-new').value.trim();
- const er=!(a>0)?'اكتب مبلغًا صحيحًا أكبر من صفر.':!c?'اختر التصنيف.':r&&!$('t-unit').value?'اختر الشقة.':!cur.id&&!$('t-date').value?'حدد التاريخ.':'';$('t-err').textContent=er;if(er)return;
+ const er=!(a>0)?'اكتب مبلغًا صحيحًا أكبر من صفر.':!c?'اختر نوع الحركة.':r&&!$('t-unit').value?'اختر الشقة.':!cur.id&&!$('t-date').value?'حدد التاريخ.':'';$('t-err').textContent=er;if(er)return;
  const {id:_,...old}=cur.o||{},d={...old,k:cur.k,amt:a,date:$('t-date').value||null,cat:c,note:$('t-note').value.trim(),year:$('t-date').value?null:cur.o?yo(cur.o):Y||base(),unit:r?+$('t-unit').value:null,months:r?mo:null,until:r?$('t-until').value||null:null,ord:old.ord||Math.max(0,...T().map(t=>+t.ord||0))+1};
  if(await save('tx/'+(cur.id||'t'+Date.now().toString(36)+Math.random().toString(36).slice(2,6)),d,$('t-err'))){$('td').close();const y=yo(d);if(Y&&y!==Y){Y=y;render();toast('حُفظت الحركة في سنة '+y)}else toast('حُفظت الحركة')}};
 $('t-del').onclick=async()=>{const {id,...d}=cur.o;if(await save('tx/'+id,null,$('t-err'))){$('td').close();toast('حُذفت الحركة',()=>save('tx/'+id,d))}};
@@ -229,7 +232,7 @@ async function save(path,d,err){busy=true;try{if(standalone){const[c,i]=path.spl
  catch(e){const m=e?.code==='invalid_argument'?'لا تملك صلاحية التعديل. اطلب من صاحب البوابة إضافتك كمحرر.':'تعذر الحفظ على هذا الجهاز. تأكد أنك لا تستخدم التصفح الخاص.';err?err.textContent=m:toast(m);return false}finally{busy=false}}
 async function start(){
  {let l=null;try{l=JSON.parse(localStorage.getItem(KEY)||'null')}catch{}
- if(l)D={tx:{},units:{},meta:{},...l};ready=true;$('msg').hidden=true;render();gate(!l);nag();return}
+ if(l)D={tx:{},units:{},meta:{},...l};ready=true;$('msg').hidden=true;render();gate(!l);nag();if(!l){let o=null;try{o=await unpack(location.hash)}catch{}if(o){if(ios&&!app){pend=o;wait_()}else{try{await put_(o);if(!app)wait_()}catch{gate(true)}}}}return}
  claude.use('downloads').then(x=>{dl=x;render()}).catch(()=>{});
  store=await claude.use('db').catch(()=>null);if(!store){canW=false;say('سجّل الدخول إلى Claude لعرض سجل الوقف.');render();return}
  const got={},tm=setTimeout(()=>say('تأخر الاتصال بالسجل، وقد لا تكون البيانات المعروضة محدثة.'),10000);
@@ -271,16 +274,18 @@ $('t-rec').onclick=async()=>{const t=cur.o;await fonts();const u=U().find(u=>u.n
 const kept=()=>{try{return+localStorage.getItem(KEPT)||0}catch{return 0}},keep=()=>{try{localStorage.setItem(KEPT,Date.now())}catch{}nag()};
 function nag(){const k=kept(),n=(D.at||0)>k&&Date.now()-k>14*864e5&&Object.keys(D.tx).length>0;$('msg').hidden=!n;if(n)$('msgt').textContent='مر أكثر من أسبوعين على آخر نسخة احتياطية. احفظ نسخة خارج الجوال.'}
 $('bk').onclick=$('keep').onclick=async()=>{if(await give('نسخة احتياطية للوقف '+today()+'.json',JSON.stringify({app:'waqf-portal',at:today(),data:D},null,1))){keep();toast('جُهزت النسخة الاحتياطية')}};
-function gate(w){$('wel').hidden=!w;$('nav').hidden=$('yr').hidden=w;all('main>section',e=>e.hidden=w||e.id!=='v-'+view);if(w){$('ins').hidden=app;$('ins-ios').hidden=!ios;$('ins-and').hidden=ios}}
+let pend=null;function wait_(){gate(true);$('imps').hidden=true;$('skip').hidden=false}
+$('skip').onclick=async()=>{try{if(pend)await put_(pend);pend=null;gate(false);render()}catch{toast('تعذر الحفظ على هذا الجهاز.')}};addEventListener('hashchange',()=>{if(!Object.keys(D.tx).length)location.reload()});
+function gate(w){$('imps').hidden=false;$('skip').hidden=true;$('wel').hidden=!w;$('nav').hidden=$('yr').hidden=w;all('main>section',e=>e.hidden=w||e.id!=='v-'+view);if(w){$('ins').hidden=app;$('ins-ios').hidden=!ios;$('ins-and').hidden=ios}}
 const put_=async d=>{const o={tx:{},units:{},meta:{},...d,at:Date.now()};localStorage.setItem(KEY,JSON.stringify(o));D=o;keep();try{navigator.storage?.persist?.()}catch{}gate(false);render()};
-const b64=async(b,m)=>new Uint8Array(await new Response(new Blob([b]).stream().pipeThrough(m)).arrayBuffer()),pack=async o=>{const u=await b64(new TextEncoder().encode(JSON.stringify(o)),new CompressionStream('deflate'));let q='';for(const c of u)q+=String.fromCharCode(c);return'WAQF1.'+btoa(q).replace(/\+/g,'-').replace(/\//g,'_').replace(/=/g,'')+'.'};
-const unpack=async x=>{const m=x.replace(/\s/g,'').match(/WAQF1\.([\w-]+)\./);if(!m)return null;const q=atob(m[1].replace(/-/g,'+').replace(/_/g,'/'));return JSON.parse(new TextDecoder().decode(await b64(Uint8Array.from(q,c=>c.charCodeAt(0)),new DecompressionStream('deflate'))))};
-$('pst').oninput=()=>$('perr').textContent='';$('pgo').onclick=async()=>{const x=$('pst').value;$('perr').textContent='';if(!x.trim()){$('perr').textContent='ألصق رسالة السجل أولًا.';return}
- let d=null;try{d=await unpack(x)}catch{}if(!d?.tx){$('perr').textContent='الرسالة غير مكتملة. ارجع إلى الواتساب وانسخ الرسالة كاملة.';return}
- const o={tx:{},units:{},meta:{}};for(const c in o)for(const[i,v]of Object.entries(d[c]||{}))if(/^[\w-]{1,60}$/.test(i)&&v&&typeof v==='object'&&(c!=='tx'||(['in','out'].includes(v.k)&&+v.amt>0)))o[c][i]=v;
+const unpack=async x=>{const m=x.replace(/\s/g,'').match(/#?s=([A-Za-z0-9]+)/);if(!m)return null;const q=atob(m[1].replace(/0(.)/g,(_,c)=>c==='1'?'+':c==='2'?'/':'0')),
+ d=JSON.parse(await new Response(new Blob([Uint8Array.from(q,c=>c.charCodeAt(0))]).stream().pipeThrough(new DecompressionStream('deflate'))).text()),o={tx:{},units:{},meta:{}};
+ for(const c in o)for(const[i,v]of Object.entries(d[c]||{}))if(/^[\w-]{1,60}$/.test(i)&&v&&typeof v==='object'&&(c!=='tx'||(['in','out'].includes(v.k)&&+v.amt>0)))o[c][i]=v;return Object.keys(o.tx).length?o:null};
+$('pst').oninput=()=>$('perr').textContent='';$('pgo').onclick=async()=>{const x=$('pst').value;$('perr').textContent='';if(!x.trim()){$('perr').textContent='ألصق الرابط أولًا.';return}
+ let o=null;try{o=await unpack(x)}catch{}if(!o){$('perr').textContent='الرابط غير مكتمل. انسخه كاملًا من الواتساب.';return}
  try{await put_(o);$('pst').value='';go('home');toast('أُدخل السجل: '+Object.keys(o.tx).length+' حركة')}catch{$('perr').textContent='تعذر الحفظ على هذا الجهاز.'}};
 $('imp').onclick=()=>$('rs').click();$('fresh').onclick=()=>put_({}).then(()=>go('units')).catch(()=>toast('تعذر الحفظ على هذا الجهاز.'));
-let pr=null;addEventListener('beforeinstallprompt',e=>{e.preventDefault();pr=e;$('insb').hidden=false;$('insm').hidden=true});$('insb').onclick=async()=>{if(!pr)return;pr.prompt();const c=await pr.userChoice;if(c.outcome==='accepted'){$('insb').hidden=true;$('insm').hidden=false;$('insm').textContent='ثُبّت التطبيق. افتحه من أيقونته على الشاشة الرئيسية.'}};
+let pr=null;addEventListener('beforeinstallprompt',e=>{e.preventDefault();pr=e;$('insb').hidden=false;$('insm').hidden=true});$('insb').onclick=async()=>{if(!pr)return;pr.prompt();const c=await pr.userChoice;if(c.outcome==='accepted'){$('insb').hidden=true;$('insm').hidden=false;$('insm').textContent='تم التثبيت. افتح «الوقف» من شاشة جوالك.'}};
 if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
 $('rsb').onclick=()=>$('rs').click();
 $('rs').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;let d;try{const x=await f.text();if(/^\s*</.test(x)){const q=JSON.parse(new DOMParser().parseFromString(x,'text/html').getElementById('seed').textContent);d={app:'waqf-portal',data:{tx:q.tx,units:q.units,meta:q.meta}}}else d=JSON.parse(x)}catch{}if(d?.app!=='waqf-portal'||!d.data?.tx)return toast('هذا ليس ملف سجل الوقف. اختر نسخة احتياطية أو ملفًا محفوظًا من البوابة.');
@@ -291,7 +296,7 @@ $('rs').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)ret
 $('sf').oninput=()=>$('sf').dataset.d=1;
 $('sf').onsubmit=async e=>{e.preventDefault();if(busy||!canW)return;const o=num($('s-open').value||0),f=num($('s-fee').value||0);if(isNaN(o)||isNaN(f)||f<0||f>100)return toast('راجع الأرقام المدخلة.');if(await save('meta/settings',{...D.meta.settings,name:$('s-name').value.trim()||'بوابة الوقف',since:$('s-since').value,opening:o,feePct:f})){delete $('sf').dataset.d;toast('حُفظت الإعدادات')}};
 
-$('nav').onclick=e=>{const b=e.target.closest('button');if(b)go(b.dataset.v)};
+$('setl').onclick=()=>go('set');$('nav').onclick=e=>{const b=e.target.closest('button');if(b)go(b.dataset.v)};
 $('addin').onclick=()=>form('in');$('addout').onclick=()=>form('out');$('addunit').onclick=()=>uform(null);$('more').onclick=()=>{shown+=60;list()};
 document.addEventListener('click',e=>{const b=e.target.closest('[data-t],[data-u],[data-pay],[data-add],[data-close]');if(!b)return;const s=b.dataset;if(s.t){const t=T().find(t=>t.id===s.t);t&&form(t.k,t)}else if(s.u){const u=U().find(u=>u.id===s.u);u&&uform(u)}else if(s.pay)form('in',null,{unit:+s.pay});else if(s.add)form(s.add);else b.closest('dialog').close()});
 for(const i of['q','fk','fc','fd'])$(i).addEventListener('input',()=>{shown=60;list()});for(const i of['rp','rf','rt'])$(i).addEventListener('input',report);
