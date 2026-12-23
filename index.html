@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>بوابة الوقف</title>
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#1f3f4e"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="الوقف"><meta name="format-detection" content="telephone=no">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; form-action 'none'; base-uri 'none'">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-192.png">
+<style>@font-face{font-family:'IBM Plex Sans Arabic';font-weight:400;font-display:swap;src:url(ibm-plex-sans-arabic-arabic-400.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+200C-200E,U+FB50-FDFF,U+FE70-FEFC}
+@font-face{font-family:'IBM Plex Sans Arabic';font-weight:400;font-display:swap;src:url(ibm-plex-sans-arabic-latin-400.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F,U+2212}
+@font-face{font-family:'IBM Plex Sans Arabic';font-weight:600;font-display:swap;src:url(ibm-plex-sans-arabic-arabic-600.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+200C-200E,U+FB50-FDFF,U+FE70-FEFC}
+@font-face{font-family:'IBM Plex Sans Arabic';font-weight:600;font-display:swap;src:url(ibm-plex-sans-arabic-latin-600.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F,U+2212}
+@font-face{font-family:'IBM Plex Sans Arabic';font-weight:700;font-display:swap;src:url(ibm-plex-sans-arabic-arabic-700.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+200C-200E,U+FB50-FDFF,U+FE70-FEFC}
+@font-face{font-family:'IBM Plex Sans Arabic';font-weight:700;font-display:swap;src:url(ibm-plex-sans-arabic-latin-700.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F,U+2212}
+@font-face{font-family:'Alexandria';font-weight:700;font-display:swap;src:url(alexandria-arabic-700.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+200C-200E,U+FB50-FDFF,U+FE70-FEFC}
+@font-face{font-family:'Alexandria';font-weight:700;font-display:swap;src:url(alexandria-latin-700.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F,U+2212}
+</style>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10181c);--ink:light-dark(#1b2429,#e9edee);--soft:light-dark(#59646a,#a9b5ba);--panel:light-dark(#f4f3ef,#1a252b);--line:light-dark(#d6d4cb,#34434b);--pom:light-dark(#1f3f4e,#1b3745);--out:light-dark(#874a12,#e6b37d);--in:light-dark(#0b6358,#74cdbf);--late:#a8480a;--field:light-dark(#fff,#141e23)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "IBM Plex Sans Arabic",Tahoma,sans-serif;overflow-x:clip;padding-bottom:88px}
+h1,h2,h3{font-family:Alexandria,"IBM Plex Sans Arabic",Tahoma,sans-serif;line-height:1.25;margin:0}h2{font-size:24px}h3{font-size:18px}
+p{margin:0}.soft{color:var(--soft);font-size:15px}.in{color:var(--in)}.out{color:var(--out)}
+.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.wrap{max-width:1140px;margin:auto;padding:0 max(16px,3vw)}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;min-height:46px;border:1.5px solid var(--line);background:var(--field);border-radius:5px;padding:6px 16px;font-weight:600}
+button.go{background:var(--pom);color:#fff;border-color:var(--pom)}button.pay{background:#0b6358;color:#fff;border-color:#0b6358}
+:focus-visible{outline:3px solid #4a90a8;outline-offset:2px}
+input,select,textarea{width:100%;min-height:48px;border:1.5px solid var(--line);border-radius:5px;background:var(--field);padding:8px 12px}
+label{display:block;font-weight:600;font-size:15px}label>input,label>select,label>textarea{margin-top:4px;font-weight:400;font-size:17px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+header{background:var(--pom);color:#fff;padding-top:env(safe-area-inset-top,0px)}
+#wel{padding-block:26px 40px}#wel h2{margin-bottom:8px}#wel ol{padding-inline-start:24px;margin:10px 0}#wel li{padding:5px 0}#wel section{background:var(--panel);border-radius:14px;padding:18px;margin-bottom:16px}#wel button{margin-top:12px;width:100%;min-height:56px}#wel svg{width:24px;height:24px;vertical-align:-6px;margin:0 3px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:14px}.top h1{font-size:21px;flex:1}#yr{width:auto;min-height:44px;background:transparent;color:#fff;border-color:#ffffff70;font-weight:600;padding:4px 10px}#yr option{background:#fff;color:#1b2429}
+nav{display:flex;gap:4px}nav button{background:none;border:0;color:inherit;padding:6px 12px}nav button[aria-current=true]{background:#fff;color:#1f3f4e}
+@media(max-width:760px){nav{position:fixed;inset:auto 0 0 0;z-index:5;background:var(--bg);color:var(--ink);border-top:1px solid var(--line);padding:6px 6px calc(6px + env(safe-area-inset-bottom,0px));justify-content:space-around}nav button{flex:1;padding:6px 2px;font-size:15px}nav button[aria-current=true]{background:#1f3f4e;color:#fff}}
+#msg{background:var(--panel);padding:12px 0;border-bottom:1px solid var(--line)}
+</style>
+<header><div class="wrap top"><h1 id="wname">بوابة الوقف</h1><select id="yr" aria-label="السنة المالية"></select>
+<nav id="nav" aria-label="الأقسام"><button data-v="home" aria-current="true">الرئيسية</button><button data-v="tx">الحركات</button><button data-v="units">الشقق</button><button data-v="rep">التقارير</button><button data-v="set">الإعدادات</button></nav></div></header>
+<div id="msg"><div class="wrap row"><span id="msgt" role="status" style="flex:1 1 220px">جارٍ فتح السجل…</span><button class="go" id="keep">حفظ نسخة</button></div></div>
+
+<style>
+.hero{border-bottom:1px solid var(--line);padding-block:30px}.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:44px;align-items:start}
+.hero h2{font-size:20px;margin-bottom:10px}
+.led{margin:0 0 18px;border-top:2px solid var(--ink)}.led div{display:flex;justify-content:space-between;gap:12px;align-items:baseline;padding:11px 2px;border-bottom:1px solid var(--line)}.led dt,.led dd{margin:0}.led dd{font-weight:600;font-size:20px}
+.led .t{border-bottom:4px double var(--ink);padding-block:14px}.led .t dt{font-weight:600}.led .t dd{font:700 clamp(34px,6vw,50px)/1.15 Alexandria,Tahoma,sans-serif}
+.hero .row button{flex:1;min-height:56px;font-size:17px}
+.wins{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:2px solid var(--ink);border-inline-start:1px solid var(--line)}
+.win{border:0;border-inline-end:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:0;padding:8px 2px;min-height:78px;line-height:1.3;background:var(--field)}
+.win b{display:block;font:700 21px/1.35 Alexandria,Tahoma,sans-serif}.win span{font-size:13px;font-weight:500;display:block;color:var(--soft)}
+.win.ok{background:#0b6358;color:#fff}.win.soon{background:#ecd9a0;color:#2b2410}.win.late{background:var(--late);color:#fff}.win.ok span,.win.soon span,.win.late span{color:inherit}
+@media(max-width:760px){.hero{padding-block:20px 26px}.hero .wrap{grid-template-columns:minmax(0,1fr);gap:28px}}
+#newy{background:var(--panel);border-bottom:1px solid var(--line)}#newy .wrap{padding-block:12px}#newy span{flex:1 1 220px}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;padding-block:36px}@media(max-width:760px){.cols{grid-template-columns:minmax(0,1fr)}}
+.bar{padding:9px 0}.bar div{display:flex;justify-content:space-between;gap:10px}.bar i{display:block;height:10px;border-radius:1px;background:var(--out);margin-top:3px}.bar.inb i{background:var(--in)}
+.sec{padding-block:28px}.sec>h2,.cols h2{margin-bottom:10px}
+.li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;width:100%;text-align:start;border:0;border-bottom:1px solid var(--line);border-radius:0;background:none;padding:11px 2px;font-weight:400}
+.li b{font-weight:600}.li .num{font-weight:700;font-size:19px}.li small{font-size:14.5px;color:var(--soft);grid-column:1}
+#dues{background:var(--panel)}#dues .wrap{padding-block:22px}
+</style>
+<main>
+<div id="wel" class="wrap" hidden>
+ <section id="ins"><h2>ثبّت التطبيق على جوالك</h2><div id="ins-ios" hidden><p>على الآيفون، افتح هذه الصفحة في Safari، ثم:</p><ol><li>اضغط زر المشاركة <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 15V3M8 7l4-4 4 4M7 11H5v10h14V11h-2"/></svg></li><li>اختر «إضافة إلى الشاشة الرئيسية»</li><li>اضغط «إضافة»، ثم افتح التطبيق من أيقونته</li></ol></div>
+ <div id="ins-and" hidden><p>على الأندرويد، افتح هذه الصفحة في Chrome.</p><button class="go" id="insb" hidden>تثبيت التطبيق</button><p id="insm" style="margin-top:8px">إن لم يظهر زر التثبيت، فاضغط قائمة المتصفح (النقاط الثلاث)، ثم «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية».</p></div>
+ <p class="soft">ثبّت التطبيق أولًا، ثم أدخل البيانات من داخله.</p></section>
+ <section><h2>أدخل سجل الوقف</h2><p>انسخ رسالة السجل التي وصلتك في الواتساب، ثم ألصقها هنا.</p><label for="pst" style="margin-top:12px">رسالة السجل</label><textarea id="pst" rows="3" autocomplete="off" spellcheck="false" placeholder="اضغط هنا مطولًا، ثم «لصق»"></textarea><p class="err" id="perr" role="alert"></p><button class="go" id="pgo">إدخال السجل</button><button id="imp">لدي ملف بدل الرسالة</button><button id="fresh">البدء بسجل جديد فارغ</button></section>
+ <p class="soft">تبقى البيانات على هذا الجهاز فقط، ولا تُرسل إلى أي موقع.</p></div>
+<section id="v-home">
+ <div id="newy" hidden><div class="wrap row"><span id="newyt"></span><button class="go" id="newyb">إضافة السنة</button></div></div>
+ <div class="hero"><div class="wrap"><div><h2 id="ledt">بيان الوقف</h2><dl class="led"><div id="opr"><dt>رصيد مرحّل من السنوات السابقة</dt><dd class="num" id="hop"></dd></div><div><dt>الإيرادات</dt><dd class="num in" id="hin"></dd></div><div><dt>المصروفات</dt><dd class="num out" id="hout"></dd></div><div class="t"><dt>الرصيد المتبقي (ريال)</dt><dd class="num" id="bal">—</dd></div></dl>
+  <div class="row edit"><button class="go" id="addin">تسجيل إيراد</button><button id="addout">تسجيل مصروف</button></div></div>
+  <div><h2>حالة إيجار الشقق</h2><div class="wins" id="wins"></div><p id="bldt" class="soft" style="margin-top:8px"></p></div></div></div>
+ <div id="dues" hidden><div class="wrap"><h2>دفعات تحتاج متابعة</h2><div id="duel"></div></div></div>
+ <div class="wrap cols"><div><h2>أين ذهبت المصروفات</h2><div id="cats"></div></div><div><h2>آخر الحركات</h2><div id="last"></div></div></div>
+</section>
+
+<style>.filt{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:10px;margin:12px 0}@media(max-width:760px){.filt{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.filt label:first-child{grid-column:1/-1}}.sum{display:flex;flex-wrap:wrap;gap:6px 22px;background:var(--panel);padding:10px 14px;border-radius:5px}</style>
+<section id="v-tx" hidden><div class="wrap sec"><div class="row" style="justify-content:space-between"><h2>سجل الحركات</h2><div class="row edit"><button class="pay" data-add="in">إيراد جديد</button><button class="go" data-add="out">مصروف جديد</button></div></div>
+ <div class="filt"><label>بحث<input id="q" type="search" placeholder="مثال: صيانة، شقة 5، 750"></label><label>النوع<select id="fk"><option value="">الكل</option><option value="in">الإيرادات</option><option value="out">المصروفات</option></select></label><label>التصنيف<select id="fc"></select></label><label>الشهر<select id="fd"></select></label></div>
+ <div class="sum" id="txsum"></div><div id="txl"></div><button id="more" hidden style="margin-top:14px">عرض المزيد</button></div></section>
+
+<style>.ug{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,310px),1fr));gap:14px;margin-top:16px}.u{background:var(--panel);border-radius:6px;padding:14px 16px;display:grid;gap:6px;align-content:start}.u .h{display:flex;justify-content:space-between;gap:8px;align-items:center}.tag{font-size:14px;font-weight:600;border-radius:6px;padding:2px 9px;background:var(--field);color:var(--soft);border:1px solid var(--line)}.tag.ok{background:#0b6358;color:#fff;border:0}.tag.soon{background:#ecd9a0;color:#2b2410;border:0}.tag.late{background:var(--late);color:#fff;border:0}.u .row{margin-top:6px}.u .row button,.u .row a{flex:1;text-align:center;padding:6px 8px;font-size:15px}a.btn{display:inline-block;min-height:46px;line-height:32px;border:1.5px solid var(--line);border-radius:5px;color:inherit;text-decoration:none;font-weight:600;background:var(--field)}</style>
+<section id="v-units" hidden><div class="wrap sec"><div class="row" style="justify-content:space-between"><h2>الشقق والمستأجرون</h2><button class="edit" id="addunit">إضافة شقة</button></div><p class="soft">سجّل لكل شقة تاريخ «مدفوع حتى» مرة واحدة، وبعدها يتقدم التاريخ تلقائيًا مع كل دفعة إيجار.</p><div class="ug" id="ug"></div></div></section>
+
+<style>.tot{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:14px;margin:20px 0;border-block:2px solid var(--ink);padding:14px 2px}.tot b{display:block;font:700 clamp(21px,4.5vw,36px)/1.3 Alexandria,Tahoma,sans-serif}.tot div{font-size:15px}.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%}th,td{text-align:start;padding:10px 8px;border-bottom:1px solid var(--line)}thead th{border-block:2px solid var(--ink)}@media(max-width:600px){table{font-size:14px}th,td{padding:9px 4px}}.note{background:var(--panel);border-radius:5px;padding:12px 16px;margin:12px 0}</style>
+<section id="v-rep" hidden><div class="wrap sec"><h2>التقارير</h2>
+ <div class="filt" style="grid-template-columns:repeat(auto-fit,minmax(150px,1fr))"><label style="grid-column:auto">الفترة<select id="rp"></select></label><label class="cus" hidden>من<input type="date" id="rf"></label><label class="cus" hidden>إلى<input type="date" id="rt"></label></div>
+ <div class="row"><button class="go dl" id="pdf">تقرير PDF</button><button class="dl" id="xls">ملف Excel</button><button id="copy">نسخ ملخص للواتساب</button></div>
+ <div class="tot" id="tot"></div><div id="rnote"></div>
+ <div class="cols" style="padding-top:10px"><div><h2>المصروفات حسب التصنيف</h2><div id="rc"></div></div><div><h2>الإيرادات حسب الشقة</h2><div id="ru"></div></div></div>
+ <div id="mon"></div><div id="ys"></div></div></section>
+
+<style>.sf{display:grid;gap:14px;max-width:560px;margin:14px 0 34px}</style>
+<section id="v-set" hidden><div class="wrap sec"><h2>الإعدادات</h2><form class="sf" id="sf"><label>اسم الوقف<input id="s-name" required></label><label>بداية السجل<input id="s-since" type="date"></label><label>رصيد افتتاحي قبل بداية السجل (ريال)<input id="s-open" inputmode="decimal"></label><label>نسبة أتعاب مكتب التحصيل من الإيجارات (%)<input id="s-fee" inputmode="decimal"></label><button class="go edit">حفظ الإعدادات</button></form>
+ <h2>السنوات المالية</h2><p class="soft">الرصيد المتبقي في كل سنة يُرحّل تلقائيًا إلى السنة التي تليها، وأي تعديل في سنة سابقة ينعكس على ما بعدها.</p><div id="yl" style="max-width:560px;margin:10px 0"></div><button class="go edit" id="addy" style="margin-bottom:34px">إضافة سنة جديدة</button>
+ <h2>النسخة الاحتياطية</h2><p class="soft">بيانات الوقف محفوظة على هذا الجهاز فقط. احفظ نسخة كل أسبوعين وأرسلها إلى نفسك أو إلى من تثق به، فحذف التطبيق أو ضياع الجوال يحذف السجل.</p><div class="row" style="margin-top:12px"><button class="dl" id="bk">حفظ نسخة احتياطية</button><button class="edit" id="rsb">استعادة من نسخة</button><input type="file" id="rs" hidden></div><div id="rsq" class="note" hidden></div></div></section>
+</main>
+
+<style>
+dialog{border:0;border-radius:8px;padding:0;width:min(540px,calc(100vw - 20px));max-height:94dvh;background:var(--bg);color:var(--ink)}dialog::backdrop{background:#10181cb0}
+dialog form{display:grid;gap:14px;padding:18px}.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;align-items:end}
+#t-amt{font:700 30px/1.3 Alexandria,Tahoma,sans-serif;min-height:62px}
+.ch{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}.ch button{padding:4px 14px}.ch button[aria-pressed=true]{background:#1f3f4e;border-color:#1f3f4e;color:#fff}
+.err{color:var(--out);font-weight:600}
+#toast{position:fixed;inset:auto 16px 92px;margin:auto;width:fit-content;max-width:calc(100vw - 32px);background:#1b2429;color:#fff;border-radius:6px;padding:8px 16px;display:flex;gap:14px;align-items:center;z-index:9}#toast button{background:#fff;color:#1b2429;border:0}
+</style>
+<dialog id="td" aria-labelledby="t-h"><form id="tf" method="dialog" novalidate><h2 id="t-h"></h2>
+ <label>المبلغ (ريال)<input id="t-amt" inputmode="decimal" autocomplete="off"></label>
+ <label id="t-catl">التصنيف<select id="t-cat"></select></label><label id="t-newl" hidden>اسم التصنيف الجديد<input id="t-new"></label>
+ <div id="t-rent"><label>الشقة<select id="t-unit"></select></label><div style="margin-top:14px"><b style="font-size:15px">المدة المدفوعة</b><div class="ch" id="t-mo"></div></div></div>
+ <div class="two"><label>التاريخ<input id="t-date" type="date"></label><label id="t-untill">مدفوع حتى<input id="t-until" type="date"></label></div>
+ <label>ملاحظة<input id="t-note" autocomplete="off"></label><p class="soft" id="t-src"></p><p class="err" id="t-err" role="alert"></p>
+ <div class="row"><button class="go" style="flex:2" id="t-save">حفظ</button><button type="button" style="flex:1" data-close>إغلاق</button></div>
+ <div class="row" id="t-ex"><button type="button" id="t-rec" class="dl">سند قبض</button><button type="button" id="t-del" class="out">حذف الحركة</button></div></form></dialog>
+<dialog id="ud" aria-labelledby="u-h"><form id="uf" method="dialog" novalidate><h2 id="u-h"></h2><div class="two"><label>الاسم<input id="u-name"></label><label>وصف إضافي<input id="u-extra"></label></div><label>اسم المستأجر<input id="u-ten" autocomplete="off"></label><label>جوال المستأجر<input id="u-ph" inputmode="tel" autocomplete="off" placeholder="05xxxxxxxx"></label><label>مدفوع حتى<input id="u-to" type="date"></label><p class="soft" id="u-hint"></p><p class="err" id="u-err" role="alert"></p><div class="row"><button class="go edit" style="flex:2">حفظ</button><button type="button" style="flex:1" data-close>إغلاق</button></div></form></dialog>
+<dialog id="yd" aria-labelledby="y-h"><form id="yf" method="dialog" novalidate><h2 id="y-h">إضافة سنة جديدة</h2><label>السنة<input id="y-n" inputmode="numeric" maxlength="4"></label><p class="soft" id="y-c"></p><p class="err" id="y-err" role="alert"></p><div class="row"><button class="go" style="flex:2">إضافة السنة</button><button type="button" style="flex:1" data-close>إغلاق</button></div></form></dialog>
+<div id="toast" role="status" hidden></div>
+
+<script>
+{
+const $=i=>document.getElementById(i),h=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),all=(s,f)=>document.querySelectorAll(s).forEach(f);
+const CO=['صيانة','ماء وكهرباء','توثيق العقود','أتعاب مكتب التحصيل','محاماة','عمالة ونظافة','ضريبة','صدقة وأضحية','توزيع على المستحقين','تقييم ورسوم','أخرى'],CI=['إيجار','تبرع ودعم','إيراد آخر'],FEE='أتعاب مكتب التحصيل';
+const KEY='waqf-portal-app',KEPT='waqf-portal-kept',app=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true,ios=/iPhone|iPad|iPod/.test(navigator.userAgent)||(/Mac/.test(navigator.userAgent)&&navigator.maxTouchPoints>1);
+let D={tx:{},units:{},meta:{}},store=null,ready=false,canW=true,view='home',shown=60,cur=null,curU=null,autoU=true,mo=null,dl=null,standalone=true;
+const n2=x=>(Math.round(x*100)/100).toLocaleString('en-US'),num=s=>{const v=parseFloat(String(s).replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/[۰-۹]/g,d=>'۰۱۲۳۴۵۶۷۸۹'.indexOf(d)).replace(/٫/g,'.').replace(/[,٬\s]/g,''));return isFinite(v)?v:NaN};
+const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'),today=()=>iso(new Date()),dt=s=>{const[a,b,c]=s.split('-').map(Number);return new Date(a,b-1,c)};
+const isD=s=>/^\d{4}-\d\d-\d\d$/.test(s||''),F=(o,c='gregory')=>new Intl.DateTimeFormat('ar-SA-u-ca-'+c+'-nu-latn',o),fL=F({day:'numeric',month:'long',year:'numeric'}),fS=F({day:'numeric',month:'short'}),fM=F({month:'long',year:'numeric'}),fH=F({day:'numeric',month:'long',year:'numeric'},'islamic-umalqura');
+const dl_=s=>isD(s)?fL.format(dt(s)):'بلا تاريخ',addM=(s,m)=>{const d=dt(s),g=d.getDate();d.setDate(1);d.setMonth(d.getMonth()+m);d.setDate(Math.min(g,new Date(d.getFullYear(),d.getMonth()+1,0).getDate()));return iso(d)};
+const days=s=>Math.round((dt(s)-dt(today()))/864e5),mon=m=>({1:'شهر',2:'شهران',12:'سنة'}[m]||(m<11?m+' أشهر':m+' شهرًا')),dn=n=>n===1?'يوم':n===2?'يومين':n<11?n+' أيام':n+' يومًا';
+let Y=null;const S=()=>({name:'بوابة الوقف',since:'',feePct:10,opening:0,...D.meta.settings});
+const T=()=>Object.entries(D.tx).map(([id,t])=>({id,...t,amt:+t.amt||0})).sort((a,b)=>(b.date||'').localeCompare(a.date||'')||(+b.ord||0)-(+a.ord||0));
+const U=()=>Object.entries(D.units).map(([id,u])=>({id,...u})).sort((a,b)=>a.no-b.no),un=n=>U().find(u=>u.no===n)?.name||'شقة '+n;
+const paid=(n,skip)=>{const u=U().find(u=>u.no===n);return[isD(u?.paidTo)?u.paidTo:'',...T().filter(t=>t.unit===n&&t.id!==skip&&isD(t.until)).map(t=>t.until)].sort().pop()||''};
+const stat=p=>{if(!p)return['','لم يحدد'];const d=days(p);return d<0?['late','متأخر '+dn(-d)]:d<=30?['soon',d?'بعد '+dn(d):'اليوم']:['ok','حتى '+fS.format(dt(p))]};
+const base=()=>+(S().since||'').slice(0,4)||+today().slice(0,4),yo=t=>isD(t.date)?+t.date.slice(0,4):+t.year||base(),MN=[...Array(12)].map((_,i)=>F({month:'long'}).format(new Date(2026,i,1)));
+const years=()=>[...new Set([base(),...(S().years||[]).map(Number),...T().map(yo)])].filter(y=>y>1900&&y<2200).sort((a,b)=>a-b),YT=()=>T().filter(t=>!Y||yo(t)===Y);
+const opening=y=>(+S().opening||0)+(y?T().filter(t=>yo(t)<y).reduce((x,t)=>x+(t.k==='in'?t.amt:-t.amt),0):0),ylab=()=>Y?'سنة '+Y:'كل السنوات';
+const add=(l,k)=>l.reduce((s,t)=>s+(t.k===k?t.amt:0),0),grp=(l,f)=>{const m=new Map;l.forEach(t=>m.set(f(t),(m.get(f(t))||0)+t.amt));return[...m].sort((a,b)=>b[1]-a[1])};
+const title=t=>t.k==='in'&&t.unit?un(t.unit):t.note||t.cat;
+const item=t=>`<button class="li" data-t="${h(t.id)}"><b>${h(title(t))}</b><span class="num ${t.k==='in'?'in':'out'}">${t.k==='in'?'+':'−'}${n2(t.amt)}</span><small>${h([t.k==='in'&&t.unit?'إيجار':t.cat!==title(t)?t.cat:'',t.months?mon(t.months):'',t.k==='in'?t.note:'',dl_(t.date)].filter(Boolean).join('، '))}</small></button>`;
+const bars=(g,c='')=>{const m=Math.max(1,...g.map(x=>x[1])),s=g.reduce((a,x)=>a+x[1],0);return g.map(([k,v])=>`<div class="bar ${c}"><div><span>${h(k)}</span><span class="num"><b>${n2(v)}</b> <span class="soft">${v/s<.01?'أقل من 1':Math.round(v/s*100)}%</span></span></div><i style="width:${v/m*100}%"></i></div>`).join('')||'<p class="soft">لا توجد حركات في هذه الفترة.</p>'};
+const inP=(t,p,a,b)=>!p||(p==='n'?!isD(t.date):isD(t.date)&&(p==='c'?(!a||t.date>=a)&&(!b||t.date<=b):+t.date.slice(5,7)===+p));
+const toast=(m,f)=>{const o=$('toast');o.textContent=m;if(f){const b=document.createElement('button');b.textContent='تراجع';b.onclick=()=>{o.hidden=true;f()};o.append(b)}o.hidden=false;clearTimeout(toast.t);toast.t=setTimeout(()=>o.hidden=true,f?9000:4000)};
+const say=m=>{$('msg').hidden=!m;$('msgt').textContent=m||''};
+const cats=k=>[...new Set([...(k==='in'?CI:CO),...T().filter(t=>t.k===k).map(t=>t.cat)])].filter(Boolean);
+
+$('fd').innerHTML='<option value="">كل الشهور</option>'+MN.map((m,i)=>`<option value="${i+1}">${m}</option>`).join('')+'<option value="n">بلا تاريخ</option>';$('rp').innerHTML='<option value="">السنة كاملة</option>'+MN.map((m,i)=>`<option value="${i+1}">${m}</option>`).join('')+'<option value="c">فترة محددة</option>';
+function render(){
+ const ys=years();if(ready&&Y===null)Y=ys.includes(+today().slice(0,4))?+today().slice(0,4):ys.at(-1);if(Y&&ready&&!ys.includes(Y))Y=ys.at(-1);
+ const s=S(),l=YT(),i=add(l,'in'),o=add(l,'out'),us=U(),op=opening(Y);
+ if(document.activeElement!==$('yr'))$('yr').innerHTML=[...ys].reverse().map(y=>`<option value="${y}">سنة ${y}</option>`).join('')+(ys.length>1?'<option value="0">كل السنوات</option>':'')+(canW&&ready?'<option value="+">إضافة سنة…</option>':'');$('yr').value=Y||0;
+ const cy=+today().slice(0,4);$('newy').hidden=!ready||!canW||ys.includes(cy)||cy<ys.at(-1);$('newyt').textContent=`بدأت سنة ${cy}. أضفها ليُرحّل إليها الرصيد وتبدأ التسجيل فيها.`;
+ $('ledt').textContent='بيان الوقف، '+ylab();$('opr').hidden=!op;$('opr').firstElementChild.textContent=Y&&Y!==base()?'رصيد مرحّل من السنوات السابقة':'رصيد افتتاحي';$('hop').textContent=n2(op);
+ $('yl').innerHTML=ys.map(y=>{const q=T().filter(t=>yo(t)===y);return`<div class="li"><b>سنة ${y}</b><span class="row"><span class="num">${n2(opening(y)+add(q,'in')-add(q,'out'))}</span>${!q.length&&y!==base()&&canW?`<button data-dy="${y}">إزالة</button>`:''}</span><small>${q.length?q.length+' حركة':'لا توجد حركات'}</small></div>`}).join('');
+ $('wname').textContent=s.name;all('.edit',e=>e.hidden=!canW||!ready);all('.dl',e=>e.hidden=!standalone&&!dl);
+ $('bal').textContent=ready?n2(op+i-o):'—';$('hin').textContent=n2(i);$('hout').textContent=n2(o);
+ const st=us.map(u=>{const p=paid(u.no);return{...u,p,s:stat(p)}}),un0=st.filter(u=>!u.p).length;
+ $('bldt').textContent=!us.length?'أضف الشقق من قسم «الشقق»':un0===us.length?'اضغط على كل شقة وحدد تاريخ «مدفوع حتى» لتظهر حالتها.':'الأخضر مدفوع، والأصفر يستحق خلال 30 يومًا، والبرتقالي متأخر.';
+ $('wins').innerHTML=st.map(u=>`<button class="win ${u.s[0]}" data-u="${h(u.id)}" aria-label="${h(u.name+'، '+u.s[1])}"><b>${h(u.no)}</b><span>${h(u.s[1])}</span></button>`).join('');
+ const du=st.filter(u=>['late','soon'].includes(u.s[0])).sort((a,b)=>a.p.localeCompare(b.p));$('dues').hidden=!du.length;
+ $('duel').innerHTML=du.map(u=>`<button class="li" data-u="${h(u.id)}"><b>${h(u.name)}${u.tenant?'، '+h(u.tenant):''}</b><span class="tag ${u.s[0]}">${h(u.s[1])}</span><small>مدفوع حتى ${h(dl_(u.p))}</small></button>`).join('');
+ $('cats').innerHTML=bars(grp(l.filter(t=>t.k==='out'),t=>t.cat));$('last').innerHTML=l.slice(0,7).map(item).join('')||'<p class="soft">ابدأ بتسجيل أول إيراد أو مصروف.</p>';
+ $('ug').innerHTML=st.map(u=>{const p=l.filter(t=>t.unit===u.no&&t.k==='in'),a=T().find(t=>t.unit===u.no&&t.k==='in');let ph=String(u.phone||'').replace(/\D/g,'').replace(/^00/,'').replace(/^0(?=5)/,'966');if(/^5\d{8}$/.test(ph))ph='966'+ph;
+  const wa=/^\d{10,15}$/.test(ph)&&u.p?`<a class="btn" target="_blank" rel="noopener" href="https://wa.me/${ph}?text=${encodeURIComponent(`السلام عليكم ورحمة الله وبركاته${u.tenant?'\nالأخ الكريم '+u.tenant:''}\nنذكركم بأن إيجار ${u.name} في ${s.name} مدفوع حتى ${dl_(u.p)}، ونأمل سداد الدفعة التالية في موعدها.\nشاكرين لكم تعاونكم.`)}">تذكير واتساب</a>`:'';
+  return`<div class="u"><div class="h"><h3>${h(u.name)}</h3><span class="tag ${u.s[0]}">${h(u.s[1])}</span></div><p class="soft">${h([u.tenant||'المستأجر غير مسجل',u.extra].filter(Boolean).join('، '))}</p><p>المحصّل ${Y?'في '+Y:''} <b class="num in">${n2(add(p,'in'))}</b> ريال ${p.length?'في':''} ${!p.length?'':p.length===1?'دفعة واحدة':p.length===2?'دفعتين':p.length<11?p.length+' دفعات':p.length+' دفعة'}</p>${a?`<p class="soft">آخر دفعة ${n2(a.amt)}${a.months?' عن '+mon(a.months):''}</p>`:''}<div class="row">${canW?`<button data-pay="${h(u.no)}">تسجيل دفعة</button>`:''}<button data-u="${h(u.id)}">البيانات</button>${wa}</div></div>`}).join('');
+ const fc=$('fc').value;$('fc').innerHTML='<option value="">الكل</option>'+[...new Set(l.map(t=>t.cat))].map(c=>`<option>${h(c)}</option>`).join('');$('fc').value=fc;if($('fc').selectedIndex<0)$('fc').value='';
+ list();report();
+ if(!$('sf').contains(document.activeElement)&&!$('sf').dataset.d){$('s-name').value=s.name;$('s-since').value=s.since;$('s-open').value=s.opening||0;$('s-fee').value=s.feePct}
+}
+function list(){const q=$('q').value.trim().toLowerCase(),l=YT().filter(t=>(!$('fk').value||t.k===$('fk').value)&&(!$('fc').value||t.cat===$('fc').value)&&inP(t,$('fd').value)&&(!q||[title(t),t.cat,t.note,t.amt,n2(t.amt),U().find(u=>u.no===t.unit)?.tenant].join(' ').toLowerCase().includes(q)));
+ $('txsum').innerHTML=`<span><b>${l.length}</b> حركة</span><span>إيرادات <b class="num in">${n2(add(l,'in'))}</b></span><span>مصروفات <b class="num out">${n2(add(l,'out'))}</b></span>`;
+ $('txl').innerHTML=l.slice(0,shown).map(item).join('')||'<p class="soft" style="padding:20px 0">لا توجد حركات مطابقة.</p>';$('more').hidden=l.length<=shown}
+function rdata(){const p=$('rp').value,a=$('rf').value,b=$('rt').value,l=(p==='c'?T():YT()).filter(t=>inP(t,p,a,b)),i=add(l,'in'),o=add(l,'out'),s=S(),rent=l.filter(t=>t.k==='in'&&t.cat==='إيجار').reduce((x,t)=>x+t.amt,0),fee=l.filter(t=>t.k==='out'&&t.cat===FEE).reduce((x,t)=>x+t.amt,0),op=p?0:opening(Y);
+ const per=!p?ylab():p==='c'?[a&&'من '+dl_(a),b&&'إلى '+dl_(b)].filter(Boolean).join(' ')||'كل الحركات المؤرخة':MN[p-1]+(Y?' '+Y:'، كل السنوات');
+ return{l,i,o,op,net:op+i-o,rent,fee,exp:rent*(+s.feePct||0)/100,per,s,miss:p?(p==='c'?T():YT()).filter(t=>!isD(t.date)).length:0,c:grp(l.filter(t=>t.k==='out'),t=>t.cat),u:grp(l.filter(t=>t.k==='in'),t=>t.unit?un(t.unit):t.cat)}}
+function report(){const r=rdata();all('.cus',e=>e.hidden=$('rp').value!=='c');
+ $('tot').innerHTML=(r.op?`<div>${Y&&Y!==base()?'رصيد مرحّل':'رصيد افتتاحي'}<b class="num">${n2(r.op)}</b></div>`:'')+`<div>الإيرادات<b class="num">${n2(r.i)}</b></div><div>المصروفات<b class="num">${n2(r.o)}</b></div><div>${$('rp').value?'الصافي':'الرصيد'}<b class="num">${n2(r.net)}</b></div>`;
+ $('rnote').innerHTML=(r.miss?`<p class="note">هذه الفترة لا تشمل ${r.miss} حركة بلا تاريخ. اختر «السنة كاملة» لعرضها.</p>`:'')+(r.exp?`<p class="note"><b>مراجعة أتعاب مكتب التحصيل:</b> نسبة ${h(r.s.feePct)}% من الإيجارات المحصلة تساوي ${n2(r.exp)} ريال، والمدفوع للمكتب ${n2(r.fee)} ريال${Math.abs(r.exp-r.fee)<.01?'، وهما متطابقان':r.exp>r.fee?`، فالفرق ${n2(r.exp-r.fee)} ريال أقل من النسبة`:`، أي أكثر بـ ${n2(r.fee-r.exp)} ريال`}.</p>`:'');
+ $('rc').innerHTML=bars(r.c);$('ru').innerHTML=bars(r.u,'inb');
+ const m={};r.l.filter(t=>isD(t.date)).forEach(t=>{const k=t.date.slice(0,7);(m[k]??={in:0,out:0})[t.k]+=t.amt});const ks=Object.keys(m).sort().slice(-12),mx=Math.max(1,...ks.flatMap(k=>[m[k].in,m[k].out]));
+ $('mon').innerHTML=ks.length?'<h2>حسب الشهر</h2>'+ks.map(k=>`<div class="bar inb"><div><b>${h(fM.format(dt(k+'-01')))}</b><span class="num"><span class="in">+${n2(m[k].in)}</span> <span class="out">−${n2(m[k].out)}</span></span></div><i style="width:${m[k].in/mx*100}%"></i><i style="background:var(--out);width:${m[k].out/mx*100}%"></i></div>`).join(''):'';
+ const ys=years();$('ys').innerHTML=ys.length<2?'':`<h2 style="margin:30px 0 10px">مقارنة السنوات</h2><div class="scroll"><table><thead><tr><th>السنة</th><th>مرحّل</th><th>إيرادات</th><th>مصروفات</th><th>الرصيد</th></tr></thead><tbody>${ys.map(y=>{const q=T().filter(t=>yo(t)===y),i=add(q,'in'),o=add(q,'out'),p=opening(y);return`<tr><td>${y}</td>${[p,i,o,p+i-o].map(x=>`<td class="num">${n2(x)}</td>`).join('')}</tr>`}).join('')}</tbody></table></div>`}
+function go(v,push=1){view=v;all('main>section',e=>e.hidden=e.id!=='v-'+v);all('#nav button',b=>b.setAttribute('aria-current',b.dataset.v===v));if(push)scrollTo(0,0)}
+
+/* نافذة الحركة */
+function form(k,t,pre={}){cur={k,id:t?.id||null,o:t||null};autoU=!t;mo=t?t.months||null:null;$('t-err').textContent='';
+ $('t-h').textContent=(t?'تعديل ':'تسجيل ')+(k==='in'?'إيراد':'مصروف');
+ const c=cats(k);$('t-cat').innerHTML=(k==='out'&&!t?'<option value="">اختر التصنيف</option>':'')+c.map(x=>`<option>${h(x)}</option>`).join('')+'<option value="+">تصنيف جديد…</option>';$('t-cat').value=t?.cat??(k==='in'?'إيجار':'');
+ $('t-unit').innerHTML='<option value="">اختر الشقة</option>'+U().map(u=>`<option value="${h(u.no)}">${h(u.name+(u.tenant?'، '+u.tenant:''))}</option>`).join('');$('t-unit').value=t?.unit??pre.unit??'';
+ $('t-amt').value=t?t.amt:'';$('t-date').value=t?t.date||'':!Y||Y===+today().slice(0,4)?today():'';$('t-until').value=t?.until||'';$('t-note').value=t?.note||'';$('t-new').value='';
+ $('t-src').textContent=t?.src?'كما ورد في ملف الوورد: '+t.src:'';$('t-ex').hidden=!t;$('t-rec').hidden=k!=='in'||(!standalone&&!dl);$('t-del').hidden=$('t-save').hidden=!canW;
+ if(pre.unit)last();sync();$('td').showModal();if(!t)$('t-amt').focus()}
+function last(){if(cur.id)return;const a=T().find(t=>t.unit===+$('t-unit').value&&t.months);if(a){if(!$('t-amt').value)$('t-amt').value=a.amt;mo=a.months}}
+function sync(){const r=cur.k==='in'&&$('t-cat').value==='إيجار';$('t-rent').hidden=$('t-untill').hidden=!r;$('t-newl').hidden=$('t-cat').value!=='+';
+ $('t-mo').innerHTML=[[1,'شهر'],[3,'3 أشهر'],[6,'6 أشهر'],[12,'سنة'],[0,'دفعة جزئية']].map(([m,x])=>`<button type="button" data-m="${m}" aria-pressed="${(mo||0)===m}">${x}</button>`).join('');
+ if(r&&autoU){const n=+$('t-unit').value,b=n&&(paid(n,cur.id)||$('t-date').value);$('t-until').value=mo&&isD(b)?addM(b,mo):''}}
+$('t-mo').onclick=e=>{const b=e.target.closest('button');if(b){mo=+b.dataset.m||null;sync();$('t-mo').querySelector(`[data-m="${mo||0}"]`).focus()}};
+$('t-cat').onchange=$('t-date').onchange=sync;$('t-unit').onchange=()=>{last();sync()};$('t-until').oninput=()=>autoU=false;
+let busy=false;
+$('tf').onsubmit=async e=>{e.preventDefault();if(busy||!canW)return;const a=num($('t-amt').value),r=!$('t-rent').hidden;let c=$('t-cat').value;if(c==='+')c=$('t-new').value.trim();
+ const er=!(a>0)?'اكتب مبلغًا صحيحًا أكبر من صفر.':!c?'اختر التصنيف.':r&&!$('t-unit').value?'اختر الشقة.':!cur.id&&!$('t-date').value?'حدد التاريخ.':'';$('t-err').textContent=er;if(er)return;
+ const {id:_,...old}=cur.o||{},d={...old,k:cur.k,amt:a,date:$('t-date').value||null,cat:c,note:$('t-note').value.trim(),year:$('t-date').value?null:cur.o?yo(cur.o):Y||base(),unit:r?+$('t-unit').value:null,months:r?mo:null,until:r?$('t-until').value||null:null,ord:old.ord||Math.max(0,...T().map(t=>+t.ord||0))+1};
+ if(await save('tx/'+(cur.id||'t'+Date.now().toString(36)+Math.random().toString(36).slice(2,6)),d,$('t-err'))){$('td').close();const y=yo(d);if(Y&&y!==Y){Y=y;render();toast('حُفظت الحركة في سنة '+y)}else toast('حُفظت الحركة')}};
+$('t-del').onclick=async()=>{const {id,...d}=cur.o;if(await save('tx/'+id,null,$('t-err'))){$('td').close();toast('حُذفت الحركة',()=>save('tx/'+id,d))}};
+/* السنوات */
+const yform=y=>{const ys=years();$('y-n').value=y||ys.at(-1)+1;$('y-err').textContent='';ycalc();$('yd').showModal()},ynum=()=>Math.round(num($('y-n').value));
+function ycalc(){const y=ynum(),ok=y>=1900&&y<2200;$('y-c').textContent=!ok?'':y<base()?'سنة سابقة لبداية السجل. ما تسجله فيها يُرحّل إلى السنوات التالية.':`الرصيد المرحّل إليها حاليًا: ${n2(opening(y))} ريال، ويتحدث تلقائيًا مع أي تعديل. تبقى بيانات الشقق والمستأجرين كما هي.`}
+$('y-n').oninput=ycalc;$('addy').onclick=()=>yform();$('newyb').onclick=()=>yform(+today().slice(0,4));
+$('yf').onsubmit=async e=>{e.preventDefault();if(busy||!canW)return;const y=ynum(),ys=years();if(!(y>=2000&&y<2100)){$('y-err').textContent='اكتب سنة ميلادية صحيحة من أربعة أرقام، مثل 2027.';return}if(ys.includes(y)){$('y-err').textContent='هذه السنة مضافة من قبل.';return}
+ const o=Y;Y=y;if(await save('meta/settings',{...S(),years:[...new Set([...ys,y])].sort()},$('y-err'))){Y=y;$('yd').close();render();go('home');toast('أُضيفت سنة '+y)}else Y=o};
+$('yr').onchange=()=>{const v=$('yr').value;$('yr').blur();if(v==='+'){$('yr').value=Y||0;yform()}else{Y=+v;shown=60;render()}};
+$('yl').onclick=async e=>{const b=e.target.closest('[data-dy]');if(b&&!busy){const old=D.meta.settings;if(await save('meta/settings',{...S(),years:years().filter(y=>y!==+b.dataset.dy)}))toast('أُزيلت سنة '+b.dataset.dy,()=>save('meta/settings',old))}};
+/* نافذة الشقة */
+function uform(u){curU=u;$('u-err').textContent='';const no=u?u.no:Math.max(0,...U().map(x=>x.no))+1;$('u-h').textContent=u?u.name:'إضافة شقة';$('u-name').value=u?u.name:'شقة '+no;$('u-extra').value=u?.extra||'';$('u-ten').value=u?.tenant||'';$('u-ph').value=u?.phone||'';$('u-to').value=u?paid(u.no):'';
+ const l=u?T().filter(t=>t.unit===u.no&&isD(t.until)):[];$('u-hint').textContent=l.length?'التاريخ محسوب من آخر دفعة مسجلة. لتقديمه عدّل الدفعة نفسها.':'حدد آخر يوم يغطيه الإيجار المدفوع، لتنبهك البوابة قبل موعد الدفعة التالية بثلاثين يومًا.';$('ud').showModal()}
+$('uf').onsubmit=async e=>{e.preventDefault();if(busy||!canW)return;if(!$('u-name').value.trim()){$('u-err').textContent='اكتب اسم الشقة.';return}
+ const no=curU?curU.no:Math.max(0,...U().map(x=>x.no))+1,{id:_,...old}=curU||{},to=$('u-to').value,d={...old,no,name:$('u-name').value.trim(),extra:$('u-extra').value.trim(),tenant:$('u-ten').value.trim(),phone:$('u-ph').value.trim(),paidTo:curU&&to===paid(no)?old.paidTo||null:to||null};
+ if(curU&&to&&to<paid(no)&&T().some(t=>t.unit===no&&isD(t.until)&&t.until>to)){$('u-err').textContent='توجد دفعة مسجلة تغطي بعد هذا التاريخ. عدّل الدفعة من سجل الحركات.';return}
+ if(await save('units/'+(curU?.id||'u'+Date.now().toString(36)),d,$('u-err'))){$('ud').close();toast('حُفظت بيانات الشقة')}};
+
+/* التخزين */
+async function save(path,d,err){busy=true;try{if(standalone){const[c,i]=path.split('/'),prev=D[c][i];try{if(d)D[c][i]=d;else delete D[c][i];const b=JSON.stringify({...D,at:Date.now()});localStorage.setItem(KEY,b);D.at=JSON.parse(b).at;render();nag()}catch(e){if(prev)D[c][i]=prev;else delete D[c][i];throw e}}else{const r=store.doc(path);d?await r.set(d):await r.delete()}return true}
+ catch(e){const m=e?.code==='invalid_argument'?'لا تملك صلاحية التعديل. اطلب من صاحب البوابة إضافتك كمحرر.':'تعذر الحفظ على هذا الجهاز. تأكد أنك لا تستخدم التصفح الخاص.';err?err.textContent=m:toast(m);return false}finally{busy=false}}
+async function start(){
+ {let l=null;try{l=JSON.parse(localStorage.getItem(KEY)||'null')}catch{}
+ if(l)D={tx:{},units:{},meta:{},...l};ready=true;$('msg').hidden=true;render();gate(!l);nag();return}
+ claude.use('downloads').then(x=>{dl=x;render()}).catch(()=>{});
+ store=await claude.use('db').catch(()=>null);if(!store){canW=false;say('سجّل الدخول إلى Claude لعرض سجل الوقف.');render();return}
+ const got={},tm=setTimeout(()=>say('تأخر الاتصال بالسجل، وقد لا تكون البيانات المعروضة محدثة.'),10000);
+ for(const c of['tx','units','meta'])store.collection(c).onSnapshot(s=>{D[c]=Object.fromEntries(s.docs.map(x=>[x.id,x.data()]));if(!s.metadata.fromCache){got[c]=1;if(got.tx&&got.units&&got.meta){ready=true;clearTimeout(tm);say('')}}render()},()=>{clearTimeout(tm);canW=false;say('انقطع الاتصال بالسجل. أغلق البوابة وافتحها من جديد.');render()})}
+
+/* الملفات */
+const down=(name,b)=>{const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),6e4)};
+async function give(name,data){const b=data instanceof Blob?data:new Blob([data]),ty={pdf:'application/pdf',png:'image/png',json:'application/json',xlsx:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'}[name.split('.').pop()],f=new File([b],name,{type:ty});
+ const touch=matchMedia('(pointer:coarse)').matches;
+ if(!touch||!navigator.canShare?.({files:[f]})){down(name,b);return true}
+ const sh=async()=>{try{await navigator.share({files:[f]});return true}catch(e){if(e.name==='AbortError')return false;throw e}};
+ try{return await sh()}catch{return new Promise(r=>{const o=$('toast');clearTimeout(toast.t);o.textContent='الملف جاهز';const k=document.createElement('button');k.textContent='مشاركة أو حفظ';k.onclick=async()=>{o.hidden=true;try{r(await sh())}catch{down(name,b);r(true)}};o.append(k);o.hidden=false})}}
+const lib=u=>new Promise((y,n)=>{if(document.querySelector(`script[src="${u}"]`))return y();const s=document.createElement('script');s.src=u;s.onload=y;s.onerror=()=>{s.remove();n()};document.head.append(s)});
+const W=1240,H=1754,fam='"IBM Plex Sans Arabic",Tahoma,sans-serif';
+function page(hh=H){const c=document.createElement('canvas');c.width=W;c.height=hh;const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,W,hh);x.direction='rtl';x.textBaseline='middle';
+ const tx=(s,X,Y,z=28,w=400,col='#1b2429',al='right',mw=1080)=>{x.font=`${w} ${z}px ${fam}`;x.fillStyle=col;x.textAlign=al;s=String(s);if(x.measureText(s).width>mw){while(s&&x.measureText(s+'…').width>mw)s=s.slice(0,-1);s+='…'}x.fillText(s,X,Y)};return{c,x,tx}}
+async function fonts(){try{await Promise.all([400,600,700].map(w=>document.fonts.load(w+' 28px "IBM Plex Sans Arabic"','وقف 12')))}catch{}}
+async function pages(){await fonts();const r=rdata(),P=[];let p,y;
+ const np=()=>{p=page();P.push(p);p.tx(r.s.name,W-80,62,38,700,'#1f3f4e');p.tx('تقرير الإيرادات والمصروفات',W-80,108,25,400,'#1b2429');p.tx(r.per,80,84,26,600,'#1b2429','left',560);p.x.fillStyle='#1f3f4e';p.x.fillRect(80,138,W-160,4);p.x.fillRect(80,146,W-160,1);y=196},need=n=>{if(y+n>H-90)np()};
+ const line=()=>{p.x.fillStyle='#d6d4cb';p.x.fillRect(80,y+25,W-160,2)},head=s=>{need(170);y+=22;p.tx(s,W-80,y,30,700,'#1f3f4e');y+=52},rw=(a,b,w=400)=>{need(52);p.tx(a,W-80,y,25,w,'#1b2429','right',760);p.tx(n2(b)+' ريال',80,y,25,w,'#1b2429','left',300);line();y+=52};
+ np();if(r.op)rw(Y&&Y!==base()?'رصيد مرحّل من السنوات السابقة':'الرصيد الافتتاحي',r.op);rw('إجمالي الإيرادات',r.i,600);rw('إجمالي المصروفات',r.o,600);rw($('rp').value?'الصافي':'الرصيد المتبقي',r.net,700);if(r.miss){p.tx(`لا يشمل التقرير ${r.miss} حركة بلا تاريخ`,W-80,y,22,400,'#874a12');y+=44}
+ head('المصروفات حسب التصنيف');r.c.forEach(x=>rw(...x));head('الإيرادات حسب الشقة');r.u.forEach(x=>rw(...x));
+ for(const[k,t]of[['in','تفصيل الإيرادات'],['out','تفصيل المصروفات']]){head(t);[...r.l].filter(t=>t.k===k).reverse().forEach(t=>{need(48);p.tx([title(t),t.k==='in'?[t.months?mon(t.months):'',t.note].filter(Boolean).join('، '):t.cat!==title(t)?t.cat:''].filter(Boolean).join('، '),W-80,y,23,400,'#1b2429','right',600);p.tx(dl_(t.date),520,y,21,400,'#59646a','right',240);p.tx(n2(t.amt),80,y,23,600,'#1b2429','left');line();y+=48})}
+ need(190);y+=70;[['أعدّه',W-80],['ناظر الوقف',560]].forEach(([a,X])=>{p.tx(a,X,y,25,600);p.x.fillStyle='#59646a';p.x.fillRect(X-470,y+16,300,1)});
+ P.forEach((q,i)=>{q.tx(`صفحة ${i+1} من ${P.length}`,80,H-45,20,400,'#59646a','left');q.tx('صدر في '+dl_(today()),W-80,H-45,20,400,'#59646a')});return P.map(q=>q.c)}
+$('pdf').onclick=async e=>{const b=e.currentTarget;b.disabled=true;try{await lib('jspdf.umd.min.js');const d=new jspdf.jsPDF({unit:'mm',format:'a4'});(await pages()).forEach((c,i)=>{if(i)d.addPage();d.addImage(c.toDataURL('image/jpeg',.88),'JPEG',0,0,210,297)});await give('تقرير الوقف '+(Y||'كل السنوات')+' '+today()+'.pdf',d.output('blob'))}catch{toast('تعذر إعداد التقرير. تحقق من الاتصال.')}b.disabled=false};
+$('xls').onclick=async e=>{const b=e.currentTarget;b.disabled=true;try{await lib('xlsx.full.min.js');const r=rdata(),w=XLSX.utils.book_new(),L=[...r.l].reverse(),sh=(n,a,c)=>{const s=XLSX.utils.aoa_to_sheet(a);s['!cols']=c.map(x=>({wch:x}));XLSX.utils.book_append_sheet(w,s,n);return s};w.Workbook={Views:[{RTL:true}]};
+ const I=L.filter(t=>t.k==='in'),O=L.filter(t=>t.k==='out');
+ const s=sh('الملخص',[[r.s.name],[r.per],[],['الرصيد الافتتاحي',r.op],['إجمالي الإيرادات',r.i],['إجمالي المصروفات',r.o],['الرصيد',r.net],[],['المصروفات حسب التصنيف'],...r.c],[34,16]);
+ s.B5={t:'n',v:r.i,f:`SUM('الإيرادات'!B2:B${I.length+1})`};s.B6={t:'n',v:r.o,f:`SUM('المصروفات'!B2:B${O.length+1})`};s.B7={t:'n',v:r.net,f:'B4+B5-B6'};
+ sh('الإيرادات',[['التاريخ','المبلغ','الشقة','النوع','المدة بالأشهر','مدفوع حتى','ملاحظة'],...I.map(t=>[t.date||'',t.amt,t.unit?un(t.unit):'',t.cat,t.months||'',t.until||'',t.note||''])],[13,12,14,14,14,13,34]);
+ sh('المصروفات',[['التاريخ','المبلغ','التصنيف','البيان'],...O.map(t=>[t.date||'',t.amt,t.cat,t.note||''])],[13,12,24,40]);
+ await give('سجل الوقف '+(Y||'كل السنوات')+' '+today()+'.xlsx',new Blob([XLSX.write(w,{type:'array',bookType:'xlsx'})]))}catch{toast('تعذر إعداد الملف. تحقق من الاتصال.')}b.disabled=false};
+$('copy').onclick=()=>{const r=rdata();navigator.clipboard.writeText(`*${r.s.name}*\n${r.per}\n\nالإيرادات: ${n2(r.i)} ريال\nالمصروفات: ${n2(r.o)} ريال\n${$('rp').value?'الصافي':'الرصيد'}: ${n2(r.net)} ريال\n\nأبرز المصروفات:\n${r.c.slice(0,5).map(x=>'- '+x[0]+': '+n2(x[1])).join('\n')}`).then(()=>toast('نُسخ الملخص'),()=>toast('تعذر النسخ'))};
+$('t-rec').onclick=async()=>{const t=cur.o;await fonts();const u=U().find(u=>u.no===t.unit),p=page(900);p.tx('سند قبض',W-80,80,50,700,'#1f3f4e');p.tx(S().name,80,80,32,600,'#1b2429','left',640);p.x.fillStyle='#1f3f4e';p.x.fillRect(80,138,W-160,4);p.x.fillRect(80,146,W-160,1);
+ p.x.fillStyle='#f4f3ef';p.x.fillRect(80,190,W-160,130);p.tx('المبلغ',W-120,255,30);p.tx(n2(t.amt)+' ريال',120,255,52,700,'#0b6358','left');let y=375;
+ for(const[a,b]of[['رقم السند',t.ord],['التاريخ',isD(t.date)?dl_(t.date)+' (الموافق '+fH.format(dt(t.date))+')':''],['استلمنا من',u?.tenant||''],['وذلك عن',[t.cat,t.unit?un(t.unit):'',t.months?mon(t.months):'',t.note].filter(Boolean).join('، ')],['مدفوع حتى',isD(t.until)?dl_(t.until):'']]){if(!b&&a==='مدفوع حتى')continue;p.tx(a,W-80,y,28,600,'#59646a');b?p.tx(b,W-300,y,30,600,'#1b2429','right',850):(p.x.fillStyle='#59646a',p.x.fillRect(480,y+14,W-780,2));y+=74}
+ p.tx('توقيع المستلم',W-80,820,28,600,'#59646a');p.x.fillStyle='#59646a';p.x.fillRect(480,834,W-780,2);p.c.toBlob(b=>give('سند قبض '+t.ord+'.png',b),'image/png')};
+const kept=()=>{try{return+localStorage.getItem(KEPT)||0}catch{return 0}},keep=()=>{try{localStorage.setItem(KEPT,Date.now())}catch{}nag()};
+function nag(){const k=kept(),n=(D.at||0)>k&&Date.now()-k>14*864e5&&Object.keys(D.tx).length>0;$('msg').hidden=!n;if(n)$('msgt').textContent='مر أكثر من أسبوعين على آخر نسخة احتياطية. احفظ نسخة خارج الجوال.'}
+$('bk').onclick=$('keep').onclick=async()=>{if(await give('نسخة احتياطية للوقف '+today()+'.json',JSON.stringify({app:'waqf-portal',at:today(),data:D},null,1))){keep();toast('جُهزت النسخة الاحتياطية')}};
+function gate(w){$('wel').hidden=!w;$('nav').hidden=$('yr').hidden=w;all('main>section',e=>e.hidden=w||e.id!=='v-'+view);if(w){$('ins').hidden=app;$('ins-ios').hidden=!ios;$('ins-and').hidden=ios}}
+const put_=async d=>{const o={tx:{},units:{},meta:{},...d,at:Date.now()};localStorage.setItem(KEY,JSON.stringify(o));D=o;keep();try{navigator.storage?.persist?.()}catch{}gate(false);render()};
+const b64=async(b,m)=>new Uint8Array(await new Response(new Blob([b]).stream().pipeThrough(m)).arrayBuffer()),pack=async o=>{const u=await b64(new TextEncoder().encode(JSON.stringify(o)),new CompressionStream('deflate'));let q='';for(const c of u)q+=String.fromCharCode(c);return'WAQF1.'+btoa(q).replace(/\+/g,'-').replace(/\//g,'_').replace(/=/g,'')+'.'};
+const unpack=async x=>{const m=x.replace(/\s/g,'').match(/WAQF1\.([\w-]+)\./);if(!m)return null;const q=atob(m[1].replace(/-/g,'+').replace(/_/g,'/'));return JSON.parse(new TextDecoder().decode(await b64(Uint8Array.from(q,c=>c.charCodeAt(0)),new DecompressionStream('deflate'))))};
+$('pst').oninput=()=>$('perr').textContent='';$('pgo').onclick=async()=>{const x=$('pst').value;$('perr').textContent='';if(!x.trim()){$('perr').textContent='ألصق رسالة السجل أولًا.';return}
+ let d=null;try{d=await unpack(x)}catch{}if(!d?.tx){$('perr').textContent='الرسالة غير مكتملة. ارجع إلى الواتساب وانسخ الرسالة كاملة.';return}
+ const o={tx:{},units:{},meta:{}};for(const c in o)for(const[i,v]of Object.entries(d[c]||{}))if(/^[\w-]{1,60}$/.test(i)&&v&&typeof v==='object'&&(c!=='tx'||(['in','out'].includes(v.k)&&+v.amt>0)))o[c][i]=v;
+ try{await put_(o);$('pst').value='';go('home');toast('أُدخل السجل: '+Object.keys(o.tx).length+' حركة')}catch{$('perr').textContent='تعذر الحفظ على هذا الجهاز.'}};
+$('imp').onclick=()=>$('rs').click();$('fresh').onclick=()=>put_({}).then(()=>go('units')).catch(()=>toast('تعذر الحفظ على هذا الجهاز.'));
+let pr=null;addEventListener('beforeinstallprompt',e=>{e.preventDefault();pr=e;$('insb').hidden=false;$('insm').hidden=true});$('insb').onclick=async()=>{if(!pr)return;pr.prompt();const c=await pr.userChoice;if(c.outcome==='accepted'){$('insb').hidden=true;$('insm').hidden=false;$('insm').textContent='ثُبّت التطبيق. افتحه من أيقونته على الشاشة الرئيسية.'}};
+if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+$('rsb').onclick=()=>$('rs').click();
+$('rs').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;let d;try{const x=await f.text();if(/^\s*</.test(x)){const q=JSON.parse(new DOMParser().parseFromString(x,'text/html').getElementById('seed').textContent);d={app:'waqf-portal',data:{tx:q.tx,units:q.units,meta:q.meta}}}else d=JSON.parse(x)}catch{}if(d?.app!=='waqf-portal'||!d.data?.tx)return toast('هذا ليس ملف سجل الوقف. اختر نسخة احتياطية أو ملفًا محفوظًا من البوابة.');
+ const L=['meta','units','tx'].flatMap(c=>Object.entries(d.data[c]||{}).map(([i,v])=>[c,i,v])).filter(([c,i,v])=>/^[\w-]{1,60}$/.test(i)&&v&&typeof v==='object'&&(c!=='tx'||(['in','out'].includes(v.k)&&+v.amt>0)));
+ if(!$('wel').hidden){const o={tx:{},units:{},meta:{}};for(const[c,i,v]of L)o[c][i]=v;try{await put_(o);go('home');toast('أُدخل السجل: '+Object.keys(o.tx).length+' حركة')}catch{toast('تعذر الحفظ على هذا الجهاز.')}return}
+ const q=$('rsq');q.hidden=false;q.innerHTML=`<p>في النسخة ${Object.keys(d.data.tx).length} حركة. ستُضاف إلى السجل، وتحل محل الحركات التي لها الرقم نفسه، ولن يُحذف شيء أضفته بعدها.</p><div class="row" style="margin-top:10px"><button class="go" id="rsy">استعادة</button><button id="rsn">إلغاء</button></div>`;
+ $('rsn').onclick=()=>q.hidden=true;$('rsy').onclick=async()=>{let n=0;for(const[c,i,v]of L){if(JSON.stringify(D[c][i])!==JSON.stringify(v)&&!await save(c+'/'+i,v)){q.textContent=`توقفت الاستعادة بعد ${n} من ${L.length}. أعد المحاولة لإكمالها.`;return}n++;if(n%10===0)q.textContent=`جارٍ الاستعادة: ${n} من ${L.length}`}q.textContent='اكتملت الاستعادة.'}};
+$('sf').oninput=()=>$('sf').dataset.d=1;
+$('sf').onsubmit=async e=>{e.preventDefault();if(busy||!canW)return;const o=num($('s-open').value||0),f=num($('s-fee').value||0);if(isNaN(o)||isNaN(f)||f<0||f>100)return toast('راجع الأرقام المدخلة.');if(await save('meta/settings',{...D.meta.settings,name:$('s-name').value.trim()||'بوابة الوقف',since:$('s-since').value,opening:o,feePct:f})){delete $('sf').dataset.d;toast('حُفظت الإعدادات')}};
+
+$('nav').onclick=e=>{const b=e.target.closest('button');if(b)go(b.dataset.v)};
+$('addin').onclick=()=>form('in');$('addout').onclick=()=>form('out');$('addunit').onclick=()=>uform(null);$('more').onclick=()=>{shown+=60;list()};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-t],[data-u],[data-pay],[data-add],[data-close]');if(!b)return;const s=b.dataset;if(s.t){const t=T().find(t=>t.id===s.t);t&&form(t.k,t)}else if(s.u){const u=U().find(u=>u.id===s.u);u&&uform(u)}else if(s.pay)form('in',null,{unit:+s.pay});else if(s.add)form(s.add);else b.closest('dialog').close()});
+for(const i of['q','fk','fc','fd'])$(i).addEventListener('input',()=>{shown=60;list()});for(const i of['rp','rf','rt'])$(i).addEventListener('input',report);
+const FI=['q','rp','rf','rt','fk','fd'],TI=['t-amt','t-cat','t-new','t-unit','t-date','t-until','t-note'],UI=['u-name','u-extra','u-ten','u-ph','u-to'],pick=a=>Object.fromEntries(a.map(i=>[i,$(i).value])),put=o=>Object.entries(o||{}).forEach(([i,v])=>{if($(i))$(i).value=v});
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({view,f:pick(FI),y:Y,t:$('td').open?{k:cur.k,o:cur.o,mo,v:pick(TI)}:null,u:$('ud').open?{o:curU,v:pick(UI)}:null}));
+const back=s=>{if(!s?.view)return;Y=s.y??null;put(s.f);go(s.view,0);render();const w=setInterval(()=>{if(!ready)return;clearInterval(w);if(s.t){form(s.t.k,s.t.o);mo=s.t.mo;autoU=false;put(s.t.v);sync()}if(s.u){uform(s.u.o);put(s.u.v)}},200)};
+render();start();if(hot?.ready)hot.ready(back);else back(hot?.data);
+}
+</script></body></html>
